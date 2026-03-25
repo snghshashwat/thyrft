@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 288 96" role="img" aria-label="THRYFT">
+  <!-- TP Mark -->
+  <g>
+    <!-- T -->
+    <rect x="12" y="8" width="44" height="8" rx="4" fill="#1a1a1a"/>
+    <rect x="28" y="16" width="12" height="56" rx="6" fill="#1a1a1a"/>
+    
+    <!-- P -->
+    <rect x="68" y="16" width="12" height="56" rx="6" fill="#1a1a1a"/>
+    <path d="M 80 16 Q 100 16 100 32 Q 100 48 80 48 L 80 16" stroke="#1a1a1a" stroke-width="12" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+    
+    <!-- Circle accent connector -->
+    <circle cx="92" cy="32" r="8" fill="#1a1a1a"/>
+  </g>
+  
+  <!-- THRYFT Text -->
+  <text x="144" y="72" font-family="Plus Jakarta Sans, sans-serif" font-size="48" font-weight="600" letter-spacing="2" fill="#1a1a1a">THRYFT</text>
+</svg>
